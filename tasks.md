@@ -1,0 +1,12 @@
+|論理名|物理名||
+|:--|:--|:--|
+|id|||
+|description|概要||
+|detail|詳細||
+|user_id|登録者||
+|deadline_date|締切日||
+|deadline_time|締切時間||
+|status|ステータス||
+|priority|優先度||
+|created|登録日時||
+|updated|更新日時||
