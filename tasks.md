@@ -8,5 +8,5 @@
 |deadline_time|締切時間||
 |status|ステータス||
 |priority|優先度||
-|created|登録日時||
-|updated|更新日時||
+|created_at|登録日時||
+|updated_at:|更新日時||
