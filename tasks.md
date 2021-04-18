@@ -9,4 +9,4 @@
 |status|ステータス||
 |priority|優先度||
 |created_at|登録日時||
-|updated_at:|更新日時||
+|updated_at|更新日時||
